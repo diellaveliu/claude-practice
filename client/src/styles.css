@@ -16,6 +16,8 @@
   --accent-contrast: #ffffff; /* 5.2:1 on accent */
   --danger: #b91c1c;
   --danger-bg: #fee2e2;
+  --warning: #92400e;       /* 7.1:1 on surface, 6.4:1 on warning-bg */
+  --warning-bg: #fef3c7;
   --switch-off: #94a3b8;
 }
 
@@ -31,6 +33,8 @@
   --accent-contrast: #0f172a; /* 6.9:1 on accent */
   --danger: #fca5a5;
   --danger-bg: #450a0a;
+  --warning: #fcd34d;       /* 10.2:1 on surface, 10.4:1 on warning-bg */
+  --warning-bg: #451a03;
   --switch-off: #475569;
 }
 
