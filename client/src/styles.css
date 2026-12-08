@@ -1,0 +1,43 @@
+/*
+ * Theme tokens. Light palette is built around a blue accent (#2563eb) on cool
+ * neutrals; dark palette keeps the same hue family, using a deep slate surface
+ * and a lighter blue accent so contrast stays WCAG AA.
+ */
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --border: #dbe1ec;
+  --text: #1f2937;          /* 13.9:1 on surface */
+  --text-muted: #5b6678;    /* 5.9:1 on surface */
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-contrast: #ffffff; /* 5.2:1 on accent */
+  --danger: #b91c1c;
+  --danger-bg: #fee2e2;
+  --switch-off: #94a3b8;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --border: #334155;
+  --text: #e5e7eb;          /* 12.0:1 on surface */
+  --text-muted: #a3b0c2;    /* 6.8:1 on surface */
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+  --accent-contrast: #0f172a; /* 6.9:1 on accent */
+  --danger: #fca5a5;
+  --danger-bg: #450a0a;
+  --switch-off: #475569;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  transition: background 0.2s, color 0.2s;
+}

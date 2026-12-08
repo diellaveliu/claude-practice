@@ -1,0 +1,35 @@
+<header class="header">
+  <h1>Todo App</h1>
+  <label class="switch" title="Toggle dark mode">
+    <span class="switch-label">{{ themeService.theme() === 'dark' ? 'Dark' : 'Light' }}</span>
+    <input
+      type="checkbox"
+      role="switch"
+      aria-label="Dark mode"
+      [checked]="themeService.theme() === 'dark'"
+      (change)="themeService.toggle()"
+    />
+    <span class="track"><span class="thumb"></span></span>
+  </label>
+</header>
+
+<main class="container">
+  <form class="add" (ngSubmit)="add()">
+    <input name="title" [(ngModel)]="newTitle" placeholder="What needs doing?" autocomplete="off" />
+    <button type="submit">Add</button>
+  </form>
+
+  <ul class="list">
+    @for (todo of todos(); track todo.id) {
+      <li [class.done]="todo.done">
+        <label>
+          <input type="checkbox" [checked]="todo.done" (change)="toggleDone(todo)" />
+          <span>{{ todo.title }}</span>
+        </label>
+        <button class="link" (click)="remove(todo)" aria-label="Delete">Delete</button>
+      </li>
+    } @empty {
+      <li class="empty">Nothing here yet.</li>
+    }
+  </ul>
+</main>
