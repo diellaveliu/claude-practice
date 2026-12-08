@@ -77,3 +77,24 @@ button.link:hover { background: var(--danger-bg); }
 .switch input:checked + .track { background: var(--accent); }
 .switch input:checked + .track .thumb { transform: translateX(20px); }
 .switch input:focus-visible + .track { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Warning banner */
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0.9rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--warning);
+  border-radius: 6px;
+}
+.banner.warning { background: var(--warning-bg); color: var(--warning); }
+button.banner-btn {
+  background: transparent;
+  color: var(--warning);
+  border: 1px solid var(--warning);
+  padding: 0.3rem 0.8rem;
+  font-size: 0.9rem;
+}
+button.banner-btn:hover { background: var(--warning); color: var(--warning-bg); }

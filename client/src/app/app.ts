@@ -21,13 +21,24 @@ export class App {
 
   protected todos = signal<Todo[]>([]);
   protected newTitle = '';
+  protected apiDown = signal(false);
 
   constructor() {
     this.load();
   }
 
   private load() {
-    this.http.get<Todo[]>('/api/todos').subscribe((t) => this.todos.set(t));
+    this.http.get<Todo[]>('/api/todos').subscribe({
+      next: (t) => {
+        this.todos.set(t);
+        this.apiDown.set(false);
+      },
+      error: () => this.apiDown.set(true),
+    });
+  }
+
+  protected retry() {
+    this.load();
   }
 
   protected add() {
