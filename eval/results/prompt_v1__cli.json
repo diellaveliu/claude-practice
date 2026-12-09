@@ -54,7 +54,7 @@
       "category": "typical",
       "input": "Todo: clean the kitchen",
       "expected": "clean the kitchen",
-      "got": "Clean the kitchen",
+      "got": "clean the kitchen",
       "passed": true,
       "error": null
     },
@@ -108,7 +108,7 @@
       "category": "no_task",
       "input": "How does MCP work?",
       "expected": null,
-      "got": "Find out how MCP works",
+      "got": "Learn how MCP works",
       "passed": false,
       "error": null
     }
