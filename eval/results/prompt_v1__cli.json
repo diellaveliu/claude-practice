@@ -1,0 +1,116 @@
+{
+  "prompt": "prompt_v1.txt",
+  "backend": "cli",
+  "model": "sonnet",
+  "score": 0.4166666666666667,
+  "results": [
+    {
+      "id": "t01",
+      "category": "typical",
+      "input": "Remind me to buy milk tomorrow",
+      "expected": "buy milk",
+      "got": "Buy milk tomorrow",
+      "passed": false,
+      "error": null
+    },
+    {
+      "id": "t02",
+      "category": "typical",
+      "input": "I need to call the dentist",
+      "expected": "call the dentist",
+      "got": "Call the dentist",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "t03",
+      "category": "typical",
+      "input": "Please add: finish the MCP course",
+      "expected": "finish the mcp course",
+      "got": "Finish the MCP course",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "t04",
+      "category": "typical",
+      "input": "Don't forget to submit the report by Friday",
+      "expected": "submit the report",
+      "got": "Submit the report by Friday",
+      "passed": false,
+      "error": null
+    },
+    {
+      "id": "t05",
+      "category": "typical",
+      "input": "pay the electricity bill",
+      "expected": "pay the electricity bill",
+      "got": "Pay the electricity bill",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "t06",
+      "category": "typical",
+      "input": "Todo: clean the kitchen",
+      "expected": "clean the kitchen",
+      "got": "clean the kitchen",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "t07",
+      "category": "typical",
+      "input": "Can you remind me to water the plants this evening?",
+      "expected": "water the plants",
+      "got": "Water the plants this evening",
+      "passed": false,
+      "error": null
+    },
+    {
+      "id": "t08",
+      "category": "typical",
+      "input": "I should email Arbias the slides",
+      "expected": "email arbias the slides",
+      "got": "Email Arbias the slides",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "t09",
+      "category": "typical",
+      "input": "Remind me to schedule a meeting with Donjeta next week",
+      "expected": "schedule a meeting with donjeta",
+      "got": "Schedule a meeting with Donjeta next week",
+      "passed": false,
+      "error": null
+    },
+    {
+      "id": "n01",
+      "category": "no_task",
+      "input": "What a beautiful day today!",
+      "expected": null,
+      "got": "",
+      "passed": false,
+      "error": null
+    },
+    {
+      "id": "n02",
+      "category": "no_task",
+      "input": "Thanks, that's all for now",
+      "expected": null,
+      "got": "",
+      "passed": false,
+      "error": null
+    },
+    {
+      "id": "n03",
+      "category": "no_task",
+      "input": "How does MCP work?",
+      "expected": null,
+      "got": "Learn how MCP works",
+      "passed": false,
+      "error": null
+    }
+  ]
+}
